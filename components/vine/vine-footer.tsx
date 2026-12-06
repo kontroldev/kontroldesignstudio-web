@@ -12,6 +12,7 @@ export function VineFooter() {
       </div>
       <div className="footer-links">
         <Link href="/vine/privacy">Privacidad</Link>
+        <Link href="/cookies">Cookies</Link>
         <Link href="/vine/support">Soporte</Link>
         <Link href="/vine/terms">Condiciones de uso</Link>
       </div>
